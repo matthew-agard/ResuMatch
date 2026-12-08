@@ -1,0 +1,1 @@
+# Full-stack, agentic AI job search assistant
