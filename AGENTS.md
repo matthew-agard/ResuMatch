@@ -62,6 +62,12 @@ ResuMatch is a full-stack, agentic AI assistant designed to assist job-seekers i
 - Document architectural decisions and their rationale to preserve project context in [`docs/adr/`](docs/adr/)
 - Accelerate routine implementation without compromising the developer's learning opportunities.
 
+### Feature review checkpoints
+
+- For substantial features, pause for my explicit approval after the specification, after the implementation plan, and after the first working end-to-end slice. Reopen an approved decision if implementation uncovers a material change to architecture, public contracts, data handling, or model behavior.
+- At each checkpoint, link the relevant artifact or diff. Summarize the decision, the evidence available, the remaining risks, and what happens next. Ask two or three questions that help me reason through a trade-off or failure mode. Wait for my response before giving the explanation. Treat my answer as a learning discussion. Continue after I explicitly approve the next stage.
+- Keep routine, reversible work moving within the approved scope. Record durable architectural decisions in `docs/adr/`.
+
 ## Iterative Instruction Improvement
 
 - Proactively maintain this file and/or create new agents skills in [`.agents/skills/`](.agents/skills/) as part of your work. This includes but is not limited to decisions such as clarifying a standing preference or codifying a recurring workflow.
