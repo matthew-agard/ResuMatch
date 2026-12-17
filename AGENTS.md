@@ -64,7 +64,8 @@ ResuMatch is a full-stack, agentic AI assistant designed to assist job-seekers i
 
 ### Feature review checkpoints
 
-- For substantial features, pause for my explicit approval after the specification, after the implementation plan, and after the first working end-to-end slice. Reopen an approved decision if implementation uncovers a material change to architecture, public contracts, data handling, or model behavior.
+- Before proceeding from the specification to implementation planning, apply the [constitution's substantial-change criteria](.specify/memory/constitution.md#development-and-review-workflow) to the full scope of related work. Any one criterion triggers the checkpoints.
+- For substantial changes, pause for my explicit approval after the specification, after the implementation plan, and after the first working end-to-end slice. If new information makes the change substantial, pause and obtain any missing approvals for checkpoints already reached, in order, before resuming work. Reopen an approved decision if implementation uncovers a material change to architecture, public contracts, data handling, or model behavior.
 - At each checkpoint, link the relevant artifact or diff. Summarize the decision, the evidence available, the remaining risks, and what happens next. Ask two or three questions that help me reason through a trade-off or failure mode. Wait for my response before giving the explanation. Treat my answer as a learning discussion. Continue after I explicitly approve the next stage.
 - Keep routine, reversible work moving within the approved scope. Record durable architectural decisions in `docs/adr/`.
 
